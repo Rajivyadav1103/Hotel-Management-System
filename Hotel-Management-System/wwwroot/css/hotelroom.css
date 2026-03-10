@@ -1,0 +1,92 @@
+﻿body {
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+/*    padding: 20px;*/
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.room-type-section {
+    margin-bottom: 30px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+    .room-type-section h2 {
+        margin-bottom: 15px;
+        color: #444;
+    }
+
+.room-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 15px;
+}
+
+/* Room cards */
+.room {
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+    transition: transform 0.2s;
+}
+
+    .room:hover:not(.booked) {
+        transform: scale(1.05);
+    }
+
+    /* Status colors */
+    .room.available {
+        background-color: #4CAF50; /* green */
+    }
+
+    .room.booked {
+        background-color: #f44336; /* red */
+        cursor: not-allowed;
+        opacity: 0.8;
+    }
+
+/* Room info */
+.room-number {
+    font-size: 1.5em;
+    margin-bottom: 5px;
+}
+
+.room-price {
+    font-size: 1em;
+}
+
+.legend {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.legend-color {
+    width: 20px;
+    height: 20px;
+    border-radius: 5px;
+}
+
+    .legend-color.available {
+        background: #4CAF50;
+    }
+
+    .legend-color.booked {
+        background: #f44336;
+    }

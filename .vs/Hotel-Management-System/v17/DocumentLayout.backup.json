@@ -1,7 +1,52 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\Dell\\OneDrive - padmashree International College\\Desktop\\.net class 1\\Hotel-Management-System\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1ED9DC01-BB88-4BB9-AF3D-E8E933733319}|Hotel-Management-System\\Hotel-Management-System.csproj|c:\\users\\dell\\onedrive - padmashree international college\\desktop\\.net class 1\\hotel-management-system\\hotel-management-system\\wwwroot\\css\\hotelroom.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{1ED9DC01-BB88-4BB9-AF3D-E8E933733319}|Hotel-Management-System\\Hotel-Management-System.csproj|solutionrelative:hotel-management-system\\wwwroot\\css\\hotelroom.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ED9DC01-BB88-4BB9-AF3D-E8E933733319}|Hotel-Management-System\\Hotel-Management-System.csproj|c:\\users\\dell\\onedrive - padmashree international college\\desktop\\.net class 1\\hotel-management-system\\hotel-management-system\\wwwroot\\js\\hotelroonlist.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{1ED9DC01-BB88-4BB9-AF3D-E8E933733319}|Hotel-Management-System\\Hotel-Management-System.csproj|solutionrelative:hotel-management-system\\wwwroot\\js\\hotelroonlist.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ED9DC01-BB88-4BB9-AF3D-E8E933733319}|Hotel-Management-System\\Hotel-Management-System.csproj|c:\\users\\dell\\onedrive - padmashree international college\\desktop\\.net class 1\\hotel-management-system\\hotel-management-system\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1ED9DC01-BB88-4BB9-AF3D-E8E933733319}|Hotel-Management-System\\Hotel-Management-System.csproj|solutionrelative:hotel-management-system\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ED9DC01-BB88-4BB9-AF3D-E8E933733319}|Hotel-Management-System\\Hotel-Management-System.csproj|c:\\users\\dell\\onedrive - padmashree international college\\desktop\\.net class 1\\hotel-management-system\\hotel-management-system\\views\\hotelroomlist\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1ED9DC01-BB88-4BB9-AF3D-E8E933733319}|Hotel-Management-System\\Hotel-Management-System.csproj|solutionrelative:hotel-management-system\\views\\hotelroomlist\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ED9DC01-BB88-4BB9-AF3D-E8E933733319}|Hotel-Management-System\\Hotel-Management-System.csproj|c:\\users\\dell\\onedrive - padmashree international college\\desktop\\.net class 1\\hotel-management-system\\hotel-management-system\\controllers\\hotelroomlistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ED9DC01-BB88-4BB9-AF3D-E8E933733319}|Hotel-Management-System\\Hotel-Management-System.csproj|solutionrelative:hotel-management-system\\controllers\\hotelroomlistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ED9DC01-BB88-4BB9-AF3D-E8E933733319}|Hotel-Management-System\\Hotel-Management-System.csproj|c:\\users\\dell\\onedrive - padmashree international college\\desktop\\.net class 1\\hotel-management-system\\hotel-management-system\\views\\room\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1ED9DC01-BB88-4BB9-AF3D-E8E933733319}|Hotel-Management-System\\Hotel-Management-System.csproj|solutionrelative:hotel-management-system\\views\\room\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ED9DC01-BB88-4BB9-AF3D-E8E933733319}|Hotel-Management-System\\Hotel-Management-System.csproj|c:\\users\\dell\\onedrive - padmashree international college\\desktop\\.net class 1\\hotel-management-system\\hotel-management-system\\controllers\\roomcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ED9DC01-BB88-4BB9-AF3D-E8E933733319}|Hotel-Management-System\\Hotel-Management-System.csproj|solutionrelative:hotel-management-system\\controllers\\roomcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ED9DC01-BB88-4BB9-AF3D-E8E933733319}|Hotel-Management-System\\Hotel-Management-System.csproj|c:\\users\\dell\\onedrive - padmashree international college\\desktop\\.net class 1\\hotel-management-system\\hotel-management-system\\dao\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ED9DC01-BB88-4BB9-AF3D-E8E933733319}|Hotel-Management-System\\Hotel-Management-System.csproj|solutionrelative:hotel-management-system\\dao\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ED9DC01-BB88-4BB9-AF3D-E8E933733319}|Hotel-Management-System\\Hotel-Management-System.csproj|c:\\users\\dell\\onedrive - padmashree international college\\desktop\\.net class 1\\hotel-management-system\\hotel-management-system\\models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ED9DC01-BB88-4BB9-AF3D-E8E933733319}|Hotel-Management-System\\Hotel-Management-System.csproj|solutionrelative:hotel-management-system\\models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ED9DC01-BB88-4BB9-AF3D-E8E933733319}|Hotel-Management-System\\Hotel-Management-System.csproj|c:\\users\\dell\\onedrive - padmashree international college\\desktop\\.net class 1\\hotel-management-system\\hotel-management-system\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1ED9DC01-BB88-4BB9-AF3D-E8E933733319}|Hotel-Management-System\\Hotel-Management-System.csproj|solutionrelative:hotel-management-system\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ED9DC01-BB88-4BB9-AF3D-E8E933733319}|Hotel-Management-System\\Hotel-Management-System.csproj|c:\\users\\dell\\onedrive - padmashree international college\\desktop\\.net class 1\\hotel-management-system\\hotel-management-system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ED9DC01-BB88-4BB9-AF3D-E8E933733319}|Hotel-Management-System\\Hotel-Management-System.csproj|solutionrelative:hotel-management-system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,11 +54,149 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive - padmashree International College\\Desktop\\.net class 1\\Hotel-Management-System\\Hotel-Management-System\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Hotel-Management-System\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive - padmashree International College\\Desktop\\.net class 1\\Hotel-Management-System\\Hotel-Management-System\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Hotel-Management-System\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T17:31:30.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "hotelroonlist.js",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive - padmashree International College\\Desktop\\.net class 1\\Hotel-Management-System\\Hotel-Management-System\\wwwroot\\js\\hotelroonlist.js",
+              "RelativeDocumentMoniker": "Hotel-Management-System\\wwwroot\\js\\hotelroonlist.js",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive - padmashree International College\\Desktop\\.net class 1\\Hotel-Management-System\\Hotel-Management-System\\wwwroot\\js\\hotelroonlist.js",
+              "RelativeToolTip": "Hotel-Management-System\\wwwroot\\js\\hotelroonlist.js",
+              "ViewState": "AgIAADIAAAAAAAAAAAAAAB0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-03-10T17:31:20.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "hotelroom.css",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive - padmashree International College\\Desktop\\.net class 1\\Hotel-Management-System\\Hotel-Management-System\\wwwroot\\css\\hotelroom.css",
+              "RelativeDocumentMoniker": "Hotel-Management-System\\wwwroot\\css\\hotelroom.css",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive - padmashree International College\\Desktop\\.net class 1\\Hotel-Management-System\\Hotel-Management-System\\wwwroot\\css\\hotelroom.css",
+              "RelativeToolTip": "Hotel-Management-System\\wwwroot\\css\\hotelroom.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-10T17:28:47.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive - padmashree International College\\Desktop\\.net class 1\\Hotel-Management-System\\Hotel-Management-System\\Views\\HotelRoomList\\Index.cshtml",
+              "RelativeDocumentMoniker": "Hotel-Management-System\\Views\\HotelRoomList\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive - padmashree International College\\Desktop\\.net class 1\\Hotel-Management-System\\Hotel-Management-System\\Views\\HotelRoomList\\Index.cshtml",
+              "RelativeToolTip": "Hotel-Management-System\\Views\\HotelRoomList\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T17:16:40.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HotelRoomListController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive - padmashree International College\\Desktop\\.net class 1\\Hotel-Management-System\\Hotel-Management-System\\Controllers\\HotelRoomListController.cs",
+              "RelativeDocumentMoniker": "Hotel-Management-System\\Controllers\\HotelRoomListController.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive - padmashree International College\\Desktop\\.net class 1\\Hotel-Management-System\\Hotel-Management-System\\Controllers\\HotelRoomListController.cs",
+              "RelativeToolTip": "Hotel-Management-System\\Controllers\\HotelRoomListController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T17:16:21.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive - padmashree International College\\Desktop\\.net class 1\\Hotel-Management-System\\Hotel-Management-System\\Views\\Room\\Index.cshtml",
+              "RelativeDocumentMoniker": "Hotel-Management-System\\Views\\Room\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive - padmashree International College\\Desktop\\.net class 1\\Hotel-Management-System\\Hotel-Management-System\\Views\\Room\\Index.cshtml",
+              "RelativeToolTip": "Hotel-Management-System\\Views\\Room\\Index.cshtml",
+              "ViewState": "AgIAADcAAAAAAAAAAAAAACEAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T16:37:20.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Room.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive - padmashree International College\\Desktop\\.net class 1\\Hotel-Management-System\\Hotel-Management-System\\Models\\Room.cs",
+              "RelativeDocumentMoniker": "Hotel-Management-System\\Models\\Room.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive - padmashree International College\\Desktop\\.net class 1\\Hotel-Management-System\\Hotel-Management-System\\Models\\Room.cs",
+              "RelativeToolTip": "Hotel-Management-System\\Models\\Room.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T16:31:33.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RoomController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive - padmashree International College\\Desktop\\.net class 1\\Hotel-Management-System\\Hotel-Management-System\\Controllers\\RoomController.cs",
+              "RelativeDocumentMoniker": "Hotel-Management-System\\Controllers\\RoomController.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive - padmashree International College\\Desktop\\.net class 1\\Hotel-Management-System\\Hotel-Management-System\\Controllers\\RoomController.cs",
+              "RelativeToolTip": "Hotel-Management-System\\Controllers\\RoomController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T16:31:14.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive - padmashree International College\\Desktop\\.net class 1\\Hotel-Management-System\\Hotel-Management-System\\DAO\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Hotel-Management-System\\DAO\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive - padmashree International College\\Desktop\\.net class 1\\Hotel-Management-System\\Hotel-Management-System\\DAO\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Hotel-Management-System\\DAO\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T17:54:12.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive - padmashree International College\\Desktop\\.net class 1\\Hotel-Management-System\\Hotel-Management-System\\Program.cs",
+              "RelativeDocumentMoniker": "Hotel-Management-System\\Program.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive - padmashree International College\\Desktop\\.net class 1\\Hotel-Management-System\\Hotel-Management-System\\Program.cs",
+              "RelativeToolTip": "Hotel-Management-System\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T17:51:56.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive - padmashree International College\\Desktop\\.net class 1\\Hotel-Management-System\\Hotel-Management-System\\appsettings.json",
+              "RelativeDocumentMoniker": "Hotel-Management-System\\appsettings.json",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive - padmashree International College\\Desktop\\.net class 1\\Hotel-Management-System\\Hotel-Management-System\\appsettings.json",
+              "RelativeToolTip": "Hotel-Management-System\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-23T17:47:49.68Z",
+              "EditorCaption": ""
             }
           ]
         }

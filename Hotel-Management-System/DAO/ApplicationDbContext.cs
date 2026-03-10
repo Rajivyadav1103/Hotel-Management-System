@@ -1,4 +1,5 @@
-﻿using Microsoft.EntityFrameworkCore;
+﻿using Hotel_Management_System.Models;
+using Microsoft.EntityFrameworkCore;
 
 namespace Hotel_Management_System.DAO
 {
@@ -8,5 +9,11 @@ namespace Hotel_Management_System.DAO
            : base(options)
         {
         }
+
+
+            public DbSet<Room> Rooms { get; set; }
+
+
     }
+    
 }
